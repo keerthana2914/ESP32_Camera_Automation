@@ -1,6 +1,6 @@
 
 def test_esp32_startup():
-    message = "ESP32 Started"
+    message = "ESP32 Camera Started"
     assert message == "ESP32 Started"
 
 
